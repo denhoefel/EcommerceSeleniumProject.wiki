@@ -1,2 +1,1 @@
-asdas
-ad
+[Dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
