@@ -1,4 +1,4 @@
-Welcome to the TestAutomation wiki!
+Welcome to my wiki page!
 
 ### Quick Links
 
