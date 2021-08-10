@@ -1,3 +1,3 @@
 [Home](https://github.com/denhoefel/TestAutomation/wiki)
 
-[Dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
+[🕮 Selenium Documentation](https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/package-summary.html)
