@@ -4,3 +4,7 @@
 * [InteliJ](https://www.jetbrains.com/idea/download/#section=windows)
 * [Chrome Driver](https://chromedriver.chromium.org/downloads)
 * [Chrome Browser](https://www.google.com/chrome/)
+
+
+## 🔧 InteliJ
+* [New Project]()
