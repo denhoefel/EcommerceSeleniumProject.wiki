@@ -4,4 +4,4 @@ Welcome to my wiki page!
 
 
 ## ☕🤖 Selenium WebDriver with Java
-* [Setup]()
+* [Setup](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Setup)
