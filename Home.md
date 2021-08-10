@@ -4,4 +4,6 @@ Welcome to my wiki page!
 
 
 ## ☕🤖 Selenium WebDriver with Java
-* [Setup](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Setup)
+* 🛠️ [Setup and structure](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Setup)
+* 🧩 [Dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
+* ☕ [Classes](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
