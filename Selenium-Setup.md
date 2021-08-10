@@ -8,7 +8,7 @@ Install the following on your PC.
 
 
 ## 🔧 InteliJ
-* [New Project]()
+* [New Project](https://github.com/denhoefel/TestAutomation/wiki/InteliJ-New-Project)
 
 ## 🧩 Dependencies
 * [Maven dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
