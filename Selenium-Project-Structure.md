@@ -23,4 +23,6 @@ Add Chromedriver to the resources directory
 
 **path**: _root/src/test/java/base
 
+![image](https://user-images.githubusercontent.com/54753478/128948205-a3bcb222-53f8-439c-82b2-0c900bc6b901.png)
+
 
