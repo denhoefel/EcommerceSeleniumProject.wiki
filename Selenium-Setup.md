@@ -9,7 +9,7 @@ Install the following on your PC.
 
 ## 🔧 InteliJ
 * [New Project](https://github.com/denhoefel/TestAutomation/wiki/InteliJ-New-Project)
-* [Project Structure]()
+* [Project Structure](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure)
 
 ## 🧩 Dependencies
 * [Maven dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
