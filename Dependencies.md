@@ -8,6 +8,9 @@ All [Maven](https://mvnrepository.com/) dependencies shall be added to pom.xml f
 
 [EasyTest](https://mvnrepository.com/artifact/org.easetech/easytest-core)
 
+
+### **Pom.xml File**
+
     <!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
     <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
