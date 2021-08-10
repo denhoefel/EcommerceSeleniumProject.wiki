@@ -1,6 +1,6 @@
 # Structure
 
-* [Resources](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure/#-resources)
+* [Resources](#-resources)
 
 
 ###  📁 Resources
