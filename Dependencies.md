@@ -33,6 +33,14 @@ All [Maven](https://mvnrepository.com/) dependencies shall be added to pom.xml f
         <version>1.4.0</version>
     </dependency>
 
+   <!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-chrome-driver -->
+    <dependency>
+        <groupId>org.seleniumhq.selenium</groupId>
+        <artifactId>selenium-chrome-driver</artifactId>
+        <version>3.141.59</version>
+    </dependency>
+
+
     <!-- It will avoid the Java: error: release version 5 not supported-->
     <build>
         <plugins>
@@ -44,3 +52,5 @@ All [Maven](https://mvnrepository.com/) dependencies shall be added to pom.xml f
             </plugin>
         </plugins>
     </build>
+
+
