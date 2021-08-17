@@ -7,4 +7,4 @@
 * [🧩 Dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
 * [☕ Classes](https://github.com/denhoefel/TestAutomation/wiki/Classes)
 * [💡 Methods](https://github.com/denhoefel/TestAutomation/wiki/Methods#setup)
-* [🕮 Selenium Documentation](https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/package-summary.html)
+* [🕮 Selenium Documentation](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Documentation)
