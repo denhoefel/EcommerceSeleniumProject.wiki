@@ -1,3 +1,5 @@
+# ✍🏻 Methods
+
 ### setUp
 ````
 public void setUp (){
