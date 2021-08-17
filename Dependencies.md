@@ -10,7 +10,7 @@ All [Maven](https://mvnrepository.com/) dependencies shall be added to pom.xml f
 
 
 ### **Pom.xml File**
-
+```
     <!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
     <dependency>
         <groupId>org.seleniumhq.selenium</groupId>
@@ -52,5 +52,5 @@ All [Maven](https://mvnrepository.com/) dependencies shall be added to pom.xml f
             </plugin>
         </plugins>
     </build>
-
+```
 
