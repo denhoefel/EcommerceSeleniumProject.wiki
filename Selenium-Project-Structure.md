@@ -32,5 +32,5 @@ _Add the base class to start your tests.
 
 ![image](https://user-images.githubusercontent.com/54753478/131324243-e3ff168c-7889-4701-ab97-b95cec7609cc.png)
 
-_Every Webpage have their own class where you can call the methods to navigate or iteract_
+_Every Webpage have their own class where you can call the element, methods to navigate or interact to the page_
 
