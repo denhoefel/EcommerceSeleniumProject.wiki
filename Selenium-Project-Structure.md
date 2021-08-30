@@ -24,10 +24,13 @@ Add Chromedriver to the resources directory
 **path**: _root/src/test/java/base
 
 ![image](https://user-images.githubusercontent.com/54753478/128948205-a3bcb222-53f8-439c-82b2-0c900bc6b901.png)
+_Add the base class to start your tests.
 
 ### 📃 pages
 
 **path**: _root/src/main/java/pages
 
 ![image](https://user-images.githubusercontent.com/54753478/131324243-e3ff168c-7889-4701-ab97-b95cec7609cc.png)
+
+_Every Webpage have their own class where you can call the methods to navigate or iteract_
 
