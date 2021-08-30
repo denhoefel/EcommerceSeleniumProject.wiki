@@ -1,13 +1,13 @@
 # WebElements
 
-### 👁️ Find Element
+### 👁️ Find Element (1)
 
 
 ````WebElement inputsLink = driver.findElement(By.linkText("Inputs"));````
 
 _Simple find element in the screen_
 
-### 👀 Find Elements
+### 👀 Find Elements (Many)
 ```` List<WebElement> links = driver.findElements(By.tagName("a"));````
 ```` System.out.println(links.size()); ````
 
