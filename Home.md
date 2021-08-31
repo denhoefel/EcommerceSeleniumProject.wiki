@@ -9,3 +9,4 @@ Welcome to my wiki page!
 * ☕ [Classes](https://github.com/denhoefel/TestAutomation/wiki/Classes)
 * 💡 [Methods](https://github.com/denhoefel/TestAutomation/wiki/Methods#setup)
 * 💝 [Selenium Methods](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Methods)
+* :mag_right: [Locators](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Locators)
