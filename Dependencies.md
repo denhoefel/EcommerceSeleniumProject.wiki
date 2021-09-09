@@ -1,6 +1,6 @@
 All [Maven](https://mvnrepository.com/) dependencies shall be added to pom.xml file of your project: 
 
-[Junit](https://mvnrepository.com/artifact/junit/junit)
+[Junit](https://mvnrepository.com/artifact/junit/junit) or [TestNG](https://mvnrepository.com/artifact/org.testng/testng/6.14.3)
 
 [Selenium java](https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java)
 
