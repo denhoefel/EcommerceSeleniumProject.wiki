@@ -8,6 +8,8 @@ All [Maven](https://mvnrepository.com/) dependencies shall be added to pom.xml f
 
 [EasyTest](https://mvnrepository.com/artifact/org.easetech/easytest-core)
 
+[Selenium Support](https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-support/3.141.59) _for dropDown selection_
+
 
 
 
