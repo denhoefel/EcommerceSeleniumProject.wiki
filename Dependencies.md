@@ -11,8 +11,18 @@ All [Maven](https://mvnrepository.com/) dependencies shall be added to pom.xml f
 [Selenium Support](https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-support/3.141.59) _for dropDown selection_
 
 
+## Proprieties
+```
+    <properties>
+
+        <maven.compiler.target>1.12</maven.compiler.target>
+        <maven.compiler.source>1.12</maven.compiler.source>
+
+    </properties>
+```
 
 
+## Dependencies
 ### **Pom.xml File**
 ```
 <dependencies>
