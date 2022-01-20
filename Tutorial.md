@@ -6,3 +6,6 @@ You can find the details on how to create the Maven Project [here](https://githu
 
 ## 3 - Add the Properties and Maven Dependencies in the pom.xml file
 Open the pom.xml file and add the [properties](https://github.com/denhoefel/TestAutomation/wiki/Dependencies#properties) to compile and the maven [dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies#dependencies)
+
+## 4 - Add ChromeDriver to the project
+Add ChromeDriver in the resources folder. Details [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-resources)
