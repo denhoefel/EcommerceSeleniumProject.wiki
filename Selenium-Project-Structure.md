@@ -25,10 +25,6 @@ Add Chromedriver to the resources directory
 ![image](https://user-images.githubusercontent.com/54753478/128948205-a3bcb222-53f8-439c-82b2-0c900bc6b901.png)
 * Class 
 
-_Add the base class to start your tests. 
-
-
-
 
 
 #  📁 Page Objects classes
