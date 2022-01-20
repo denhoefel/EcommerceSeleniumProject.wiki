@@ -15,3 +15,9 @@ Open the pom.xml file and add the [properties](https://github.com/denhoefel/Test
 * **Add ChromeDriver to the project**
 
 Add ChromeDriver in the resources folder. Details [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-resources)
+
+## 2 - WebDriver
+* **Create the Base Tests Class inside the Base package**
+   * Package [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-base)
+   * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#-basetests)
+
