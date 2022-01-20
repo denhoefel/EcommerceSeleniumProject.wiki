@@ -1,11 +1,17 @@
-## 1 - Download the Resources
+## 1 - Setup
+
+* **Download the Resources**
+
 The first thing to do is to download the resources to run selenium on your pc. Click [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Setup#-resources) to download them.
 
-## 2 - Create a new Maven Project in InteliJ
+* **Create a new Maven Project in InteliJ**
+
 You can find the details on how to create the Maven Project [here](https://github.com/denhoefel/TestAutomation/wiki/InteliJ-New-Project)
 
-## 3 - Add the Properties and Maven Dependencies in the pom.xml file
+* **Add the Properties and Maven Dependencies in the pom.xml file**
+
 Open the pom.xml file and add the [properties](https://github.com/denhoefel/TestAutomation/wiki/Dependencies#properties) to compile and the maven [dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies#dependencies)
 
-## 4 - Add ChromeDriver to the project
+* **Add ChromeDriver to the project**
+
 Add ChromeDriver in the resources folder. Details [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-resources)
