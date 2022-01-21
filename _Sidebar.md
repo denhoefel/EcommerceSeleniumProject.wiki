@@ -1,4 +1,4 @@
-## [🏠 Home](https://github.com/denhoefel/TestAutomation/wiki-home)
+## [🏠 Home](https://github.com/denhoefel/TestAutomation/wiki/%F0%9F%8F%A0-Home)
 
 
 ### Selenium Web Java
