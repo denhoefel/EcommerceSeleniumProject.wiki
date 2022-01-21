@@ -1,4 +1,5 @@
-📙 **BaseTests** ⭐ 
+## BaseTests
+📘  ⭐ 
 
 _While this class is created you will need to create a "HomePage" class as well_
 ```
@@ -23,7 +24,8 @@ public void tearDown(){
 }
 ```
 
-📄 **HomePage** ⭐ 
+## HomePage 
+📄  ⭐ 
 
 ```
 package pages;
