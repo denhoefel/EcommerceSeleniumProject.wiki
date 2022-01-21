@@ -1,4 +1,4 @@
-## 📀 Resources
+## Resources 📀
 Install the following on your PC.
 
 * [JAVA SE 10+](https://www.oracle.com/java/technologies/javase-downloads.html)
