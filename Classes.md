@@ -25,7 +25,37 @@ public void tearDown(){
 
 📄 **HomePage** ⭐ 
 
+```
+package pages;
 
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+
+public class HomePage {
+
+ private WebDriver driver;
+
+ public HomePage(WebDriver driver) { //constructor
+  this.driver = driver;
+ }
+
+ public void clickLink(String linkText){ //easy way to reuse the method to click in different links from the homepage by changing the text of the link.
+  driver.findElement(By.linkText(linkText)).click();
+ }
+
+ public LoginPage clickFormAuthentication(){ //click on Form Authentication link
+  clickLink("Form Authentication");
+  return new LoginPage(driver);
+ }
+
+ public DropDownPage clickDropDownPage(){ //click on dropDown page link
+  clickLink("Dropdown");
+  return new DropDownPage(driver);
+ }
+
+
+}
+```
 
 
 
