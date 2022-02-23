@@ -3,6 +3,13 @@
 
 _While this class is created you will need to create a "HomePage" class as well_
 ```
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.BeforeClass;
+import pages.HomePage;
+
 public class BaseTests {
 
 private WebDriver driver;
