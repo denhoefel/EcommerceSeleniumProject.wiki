@@ -26,3 +26,6 @@ _This class will be responsible to inform what happens before and after the test
 * **Create the Pages package and the HomePage Class inside**
    * Package [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-pages)
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#homepage---before-adding-the-link-to-new-pages)
+
+* **Update the HomePage by adding the actions to go to other pages**
+   * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#homepage---update-1)
