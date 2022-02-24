@@ -31,7 +31,7 @@ public void tearDown(){
 }
 ```
 
-## HomePage - In the beginning of the project
+## HomePage - Before adding the link to new pages
 📄  ⭐ 
 
 ```
