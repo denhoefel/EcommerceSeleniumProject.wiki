@@ -82,12 +82,6 @@ public class HomePage {
   return new LoginPage(driver);
  }
 
- public DropDownPage clickDropDownPage(){ //click on dropDown page link
-  clickLink("Dropdown");
-  return new DropDownPage(driver);
- }
-
-
 }
 ```
 
