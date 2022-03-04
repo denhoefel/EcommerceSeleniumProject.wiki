@@ -1,4 +1,6 @@
-## 1 - Setup
+# Setup
+![Setup](https://cdn-icons.flaticon.com/png/128/2482/premium/2482499.png?token=exp=1646354452~hmac=2330e4fbad284d7670cdf7e8a883cdcf)
+## 1 - Download and installation
 
 * **Download the Resources**
 
