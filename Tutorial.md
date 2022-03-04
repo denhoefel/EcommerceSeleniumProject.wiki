@@ -45,5 +45,11 @@ _This class can be accessed from the home page. You will provide the credentials
 * **Create the LoginPage Class inside the pages package**
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#login-page)
 
+
+## 4 - Secure Area Page
+_This class is shown to the user when the credentials are provided and the system gets accessible. 
+* **Create the SecureAreaPage Class inside the pages package**
+   * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#secure-area-page)
+
 # Tests
 ![Tests](https://cdn-icons-png.flaticon.com/128/1581/1581884.png)
