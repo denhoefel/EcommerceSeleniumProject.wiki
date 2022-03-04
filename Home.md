@@ -12,6 +12,10 @@ Welcome to my wiki page!
 * 💝 [Selenium Methods](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Methods)
 * :mag_right: [Locators](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Locators)
 
-### Dados Fake
+### Fake data
 * 🤓 [4 Devs](https://www.4devs.com.br/)
 * 🤓 [theonegenerator](https://theonegenerator.com/)
+
+### Websites to automate
+http://automationpractice.com/index.php
+http://the-internet.herokuapp.com/
