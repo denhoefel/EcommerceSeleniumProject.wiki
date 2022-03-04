@@ -35,5 +35,5 @@ _This class is the first page that you can see in the application. From this pag
 ## 4 - Login Page
 _This class can be accessed from the home page. You will provide the credentials and log in to the system, going to a 3rd page that contains the assertion.
 * **Create the LoginPage Class inside the pages package**
-   * Class [here](criar)
+   * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#login-page)
 
