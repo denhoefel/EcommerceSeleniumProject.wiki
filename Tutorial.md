@@ -16,12 +16,16 @@ Open the pom.xml file and add the [properties](https://github.com/denhoefel/Test
 
 Add ChromeDriver in the resources folder. Details [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-resources)
 
+# Framework 
+![Framework](https://cdn-icons.flaticon.com/png/128/4319/premium/4319207.png?token=exp=1646354311~hmac=f1749300335c28b8889e5fc5585effe3)
 ## 2 - Base Tests
 _This class will be responsible to configure the webdriver. It will inform what happens before and after the test execution, configuring the webDriver, maximizing the window, get the initial page, instantiating the HomePage_
 * **Create the Base package and the BaseTests Class inside**
    * Package [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-base)
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#basetests)
 
+# Page objects
+![webpages](https://cdn-icons-png.flaticon.com/128/718/718110.png)
 ## 3 - Home Page
 _This class is the first page that you can see in the application. From this page, you can go to the other ones. You don't need to create the link to all the pages, only for the ones that you will use in the test.
 
@@ -37,3 +41,5 @@ _This class can be accessed from the home page. You will provide the credentials
 * **Create the LoginPage Class inside the pages package**
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#login-page)
 
+# Tests
+![Tests](https://cdn-icons-png.flaticon.com/128/1581/1581884.png)
