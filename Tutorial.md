@@ -31,9 +31,9 @@ _This class will be responsible to configure the webdriver. It will inform what 
 # Page objects
 ![webpages](https://cdn-icons-png.flaticon.com/128/718/718110.png) 
 
-Page Object model is an object design pattern in Selenium, where web pages are represented as classes, and the various elements on the page are defined as variables on the class. All possible user interactions can then be implemented as methods on the class
+_Page Object model is an object design pattern in Selenium, where web pages are represented as classes, and the various elements on the page are defined as variables on the class. All possible user interactions can then be implemented as methods on the class_
 ## 3 - Home Page
-_This class is the first page that you can see in the application. From this page, you can go to the other ones. You don't need to create the link to all the pages, only for the ones that you will use in the test.
+_This class is the first page that you can see in the application. From this page, you can go to the other ones. You don't need to create the link to all the pages, only for the ones that you will use in the test._
 
 * **Create the Pages package and the HomePage Class inside**
    * Package [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-pages)
@@ -43,13 +43,13 @@ _This class is the first page that you can see in the application. From this pag
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#homepage---update-1)
 
 ## 4 - Login Page
-_This class can be accessed from the home page. You will provide the credentials and log in to the system, going to a 3rd page that contains the assertion.
+_This class can be accessed from the home page. You will provide the credentials and log in to the system, going to a 3rd page that contains the assertion._
 * **Create the LoginPage Class inside the pages package**
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#login-page)
 
 
-## 4 - Secure Area Page
-_This class is shown to the user when the credentials are provided and the system gets accessible. 
+## 5 - Secure Area Page
+_This class is shown to the user when the credentials are provided and the system gets accessible._ 
 * **Create the SecureAreaPage Class inside the pages package**
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#secure-area-page)
 
