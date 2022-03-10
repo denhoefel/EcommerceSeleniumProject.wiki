@@ -1,0 +1,2 @@
+### Caused by: java.lang.ClassNotFoundException: org.openqa.selenium.HasAuthentication
+* This error happens when your pom dependencies are wrong. Maybe you have JUnit and TestNG dependencies in the same project.
