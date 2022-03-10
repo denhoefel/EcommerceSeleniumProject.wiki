@@ -1,7 +1,7 @@
 _On this tutorial, you will learn how to automate tests via Selenium Webdriver with Java and TestNG. The page being automated is http://the-internet.herokuapp.com/, which contains many examples of different pages. The tutorial will explain how to test the "Login page" area._
 
 # Setup
-![Setup](https://cdn-icons.flaticon.com/png/128/2482/premium/2482499.png?token=exp=1646354452~hmac=2330e4fbad284d7670cdf7e8a883cdcf)
+![Setup](https://cdn-icons-png.flaticon.com/128/826/826073.png)
 ## 1 - Download and installation
 
 * **Download the Resources**
@@ -21,7 +21,7 @@ Open the pom.xml file and add the [properties](https://github.com/denhoefel/Test
 Add ChromeDriver in the resources folder. Details [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-resources)
 
 # Framework 
-![Framework](https://cdn-icons.flaticon.com/png/128/4319/premium/4319207.png?token=exp=1646354311~hmac=f1749300335c28b8889e5fc5585effe3)
+![Framework](https://cdn-icons.flaticon.com/png/128/3097/premium/3097919.png?token=exp=1646936042~hmac=f88d2c80620f4c2898a69846bcd96504)
 ## 2 - Base Tests
 _This class will be responsible to configure the webdriver. It will inform what happens before and after the test execution, configuring the webDriver, maximizing the window, get the initial page, instantiating the HomePage_
 * **Create the Base package and the BaseTests Class inside**
