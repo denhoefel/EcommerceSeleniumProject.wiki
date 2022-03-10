@@ -55,3 +55,5 @@ _This class is shown to the user when the credentials are provided and the syste
 
 # Tests
 ![Tests](https://cdn-icons-png.flaticon.com/128/1581/1581884.png)
+* **Create the LoginTests class inside the Tests>Java package**
+   * Class [here](criar pagina)
