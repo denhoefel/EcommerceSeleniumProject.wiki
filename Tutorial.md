@@ -54,7 +54,8 @@ _This class is shown to the user when the credentials are provided and the syste
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#secure-area-page)
 
 # Tests
-_This class contains the import of testNG and assertEquals to run the test and assert it. The class should extend BaseTests to receive all the attributes or methods from the father class.
 ![Tests](https://cdn-icons-png.flaticon.com/128/1581/1581884.png)
+
+_This class contains the import of testNG and assertEquals to run the test and assert it. The class should extend BaseTests to receive all the attributes or methods from the father class._
 * **Create the LoginTests class inside the Tests>Java package**
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#-logintests)
