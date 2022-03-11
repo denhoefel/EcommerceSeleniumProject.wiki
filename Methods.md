@@ -1,13 +1,9 @@
-# ✍🏻 Methods
+# Methods
 
-### setUp
+### ✔️ Assertions
 ````
-public void setUp (){
-
-System.setProperty("webdriver.chrome.driver","resources/chromedriver.exe");
-driver = new ChromeDriver();
-driver.get("http://the-internet.herokuapp.com/");
-
-System.out.println(driver.getTitle());
-}
+assertEquals('received text', 'expected'); //compare with the exact same text
+````
+````
+assertEquals('received text', 'expected'); //compare with the exact same text
 ````
