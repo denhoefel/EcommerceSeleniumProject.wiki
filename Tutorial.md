@@ -23,7 +23,7 @@ Add ChromeDriver in the resources folder. Details [here](https://github.com/denh
 # Framework 
 ![Framework](https://cdn-icons.flaticon.com/png/128/3097/premium/3097919.png?token=exp=1646936042~hmac=f88d2c80620f4c2898a69846bcd96504)
 ## 2 - Base Tests
-_This class will be responsible to configure the webdriver. It will inform what happens before and after the test execution, configuring the webDriver, maximizing the window, get the initial page, instantiating the HomePage_
+_This class will be responsible to configure the webdriver. It will inform what happens before and after the test execution, configuring the webDriver, maximizing the window, getting the initial page, instantiating a 'PROTECTED' HomePage object. This object will be re-used in the test classes_
 * **Create the Base package and the BaseTests Class inside**
    * Package [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-base)
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#basetests)
@@ -54,6 +54,7 @@ _This class is shown to the user when the credentials are provided and the syste
    * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#secure-area-page)
 
 # Tests
+_This class contains the import of testNG and assertEquals to run the test and assert it. The class should extend BaseTests to receive all the attributes or methods from the father class.
 ![Tests](https://cdn-icons-png.flaticon.com/128/1581/1581884.png)
 * **Create the LoginTests class inside the Tests>Java package**
-   * Class [here](criar pagina)
+   * Class [here](https://github.com/denhoefel/TestAutomation/wiki/Classes#-logintests)
