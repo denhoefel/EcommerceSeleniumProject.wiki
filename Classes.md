@@ -152,7 +152,7 @@ public class SecureAreaPage {
 
 ## 🔎 LoginTests
 
-´´´
+```
 package Login;
 import base.BaseTests;
 import org.testng.annotations.Test;
@@ -172,6 +172,5 @@ public void testSuccessfulLogin(){
             "×");
 }
 }
-
-´´´
+```
 
