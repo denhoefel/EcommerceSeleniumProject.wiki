@@ -34,7 +34,8 @@ _This class will be responsible to configure the webdriver. It will inform what 
 # Page objects
 ![webpages](https://cdn-icons-png.flaticon.com/128/718/718110.png) 
 
-![image](https://user-images.githubusercontent.com/54753478/158681550-ea48a860-e323-4a51-9d55-516bd5f98f3e.png)
+![image](https://user-images.githubusercontent.com/54753478/158709655-54dd5191-4950-46a3-a1bc-97a18cace2d1.png)
+
 
 _Page Object model is an object design pattern in Selenium, where web pages are represented as classes, and the various elements on the page are defined as variables on the class. All possible user interactions can then be implemented as methods on the class_
 ## 3 - Home Page
