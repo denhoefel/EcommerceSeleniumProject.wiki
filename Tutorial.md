@@ -22,6 +22,9 @@ Add ChromeDriver in the resources folder. Details [here](https://github.com/denh
 
 # Framework 
 ![1958764](https://user-images.githubusercontent.com/54753478/158678850-a1a94117-236f-4b13-ba04-4927850fd38c.png)
+
+![image](https://user-images.githubusercontent.com/54753478/158683858-38e12b30-edd3-4c09-bf4f-eb3be9992ade.png)
+
 ## 2 - Base Tests
 _This class will be responsible to configure the webdriver. It will inform what happens before and after the test execution, configuring the webDriver, maximizing the window, getting the initial page, instantiating a 'PROTECTED' HomePage object. This object will be re-used in the test classes_
 * **Create the Base package and the BaseTests Class inside**
