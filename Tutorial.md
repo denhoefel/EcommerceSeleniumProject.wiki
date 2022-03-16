@@ -31,6 +31,8 @@ _This class will be responsible to configure the webdriver. It will inform what 
 # Page objects
 ![webpages](https://cdn-icons-png.flaticon.com/128/718/718110.png) 
 
+![image](https://user-images.githubusercontent.com/54753478/158681550-ea48a860-e323-4a51-9d55-516bd5f98f3e.png)
+
 _Page Object model is an object design pattern in Selenium, where web pages are represented as classes, and the various elements on the page are defined as variables on the class. All possible user interactions can then be implemented as methods on the class_
 ## 3 - Home Page
 _This class is the first page that you can see in the application. From this page, you can go to the other ones. You don't need to create the link to all the pages, only for the ones that you will use in the test._
