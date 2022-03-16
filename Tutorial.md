@@ -21,7 +21,7 @@ Open the pom.xml file and add the [properties](https://github.com/denhoefel/Test
 Add ChromeDriver in the resources folder. Details [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-resources)
 
 # Framework 
-![Framework](https://cdn-icons.flaticon.com/png/128/3097/premium/3097919.png?token=exp=1646936042~hmac=f88d2c80620f4c2898a69846bcd96504)
+![1958764](https://user-images.githubusercontent.com/54753478/158678850-a1a94117-236f-4b13-ba04-4927850fd38c.png)
 ## 2 - Base Tests
 _This class will be responsible to configure the webdriver. It will inform what happens before and after the test execution, configuring the webDriver, maximizing the window, getting the initial page, instantiating a 'PROTECTED' HomePage object. This object will be re-used in the test classes_
 * **Create the Base package and the BaseTests Class inside**
