@@ -1,5 +1,5 @@
 # WebElements
-
+## Find and Click elements
 ### 👁️ Find Element (1)
 
 
@@ -16,3 +16,6 @@ _Check the number of elements in a list_
 
 ### 🖱️ Click Elements
 ````inputsLink.click();````
+
+## Advanced Elements
+Use the **Actions **class from Selenium
