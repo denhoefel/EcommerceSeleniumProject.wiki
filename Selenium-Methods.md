@@ -18,4 +18,4 @@ _Check the number of elements in a list_
 ````inputsLink.click();````
 
 ## Advanced Elements
-Use the **Actions **class from Selenium
+Use the **Actions** class from Selenium
