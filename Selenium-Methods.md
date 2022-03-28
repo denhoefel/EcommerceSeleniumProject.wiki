@@ -19,3 +19,7 @@ _Check the number of elements in a list_
 
 ## Advanced Elements
 Use the **Actions** class from Selenium
+
+## ⌨️ Keyboard Keys to be used in sendKeys
+Use the Keys class from Selenium to send the special keys from the keyboard
+![image](https://user-images.githubusercontent.com/54753478/160461947-f8346b77-f774-4f5c-9bc2-72e3a191a8e9.png)
