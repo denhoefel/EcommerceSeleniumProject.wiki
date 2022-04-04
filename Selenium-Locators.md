@@ -18,7 +18,8 @@ _open the chrome console. Press CTRL + F
 
 
 ## Xpath
-
-![image](https://user-images.githubusercontent.com/54753478/131422337-1aa5964b-3bfd-4d72-bdb4-9ede40643fe5.png)
-
 _To open the Chrome Console press CTRL + F_
+
+![image](https://user-images.githubusercontent.com/54753478/161646838-0196b343-5d60-42cb-a071-8e4ee827484e.png)
+![image](https://user-images.githubusercontent.com/54753478/161647508-1a3444b9-28cb-444e-a179-96131eb2186e.png)
+
