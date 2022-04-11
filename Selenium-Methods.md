@@ -15,7 +15,7 @@ _Check the number of elements in a list_
 
 
 ### 🖱️ Click Elements
-````inputsLink.click();````
+inputsLink.click();````
 
 ## Advanced Elements
 Use the **Actions** class from Selenium
@@ -23,3 +23,20 @@ Use the **Actions** class from Selenium
 ## ⌨️ Keyboard Keys to be used in sendKeys
 Use the Keys class from Selenium to send the special keys from the keyboard
 ![image](https://user-images.githubusercontent.com/54753478/160461947-f8346b77-f774-4f5c-9bc2-72e3a191a8e9.png)
+
+
+## 🗔 JS Popup Alert
+To click on "ok" to confirm the alert
+
+````driver.switchTo().alert().accept();````
+
+To click on "Cancel" to dismiss the alert
+
+````driver.switchTo().alert().dismiss();````
+
+To write some text in the JS pop up
+
+````driver.switchTo().alert().sendkeys(text);````
+
+
+## 📂 File Upload
