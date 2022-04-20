@@ -48,3 +48,5 @@ public void uploadFile (String absolutePathOfFile){
 clickUploadButton();
     }
 ```` 
+
+## 📂 Mouse Click
