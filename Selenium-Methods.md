@@ -40,3 +40,11 @@ To write some text in the JS pop up
 
 
 ## 📂 File Upload
+To upload a file you need to find the input field and use the sendKeys method with the location of the file.
+
+````   
+public void uploadFile (String absolutePathOfFile){
+   driver.findElement(inputField).sendKeys(absolutePathOfFile);
+clickUploadButton();
+    }
+```` 
