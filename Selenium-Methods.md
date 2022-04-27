@@ -13,10 +13,6 @@ _Simple find element in the screen_
 
 _Check the number of elements in a list_
 
-
-### 🖱️ Click Elements
-inputsLink.click();````
-
 ## Advanced Elements
 Use the **Actions** class from Selenium
 
@@ -38,6 +34,11 @@ To write some text in the JS pop up
 
 ````driver.switchTo().alert().sendkeys(text);````
 
+To get the pop up text
+   
+```` driver.switchTo().alert().getText();````
+ 
+
 
 ## 📂 File Upload
 To upload a file you need to find the input field and use the sendKeys method with the location of the file.
@@ -49,4 +50,15 @@ clickUploadButton();
     }
 ```` 
 
-## 📂 Mouse Click
+## 🖱️ Mouse Actions
+
+To Right-click with the mouse
+````  
+    public void rightClick(){
+        Actions action = new Actions(driver);
+        action.contextClick(driver.findElement(hotSpot)).perform();
+    }
+````  
+Click Elements
+
+```` inputsLink.click();````
