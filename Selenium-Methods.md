@@ -62,3 +62,10 @@ To Right-click with the mouse
 Click Elements
 
 ```` inputsLink.click();````
+
+## 🖼️ Iframes
+
+![image](https://user-images.githubusercontent.com/54753478/166837495-b6db9593-8fca-4ab6-a6d0-85d45f10a280.png)
+
+
+
