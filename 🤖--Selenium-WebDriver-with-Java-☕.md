@@ -1,5 +1,3 @@
-  🤖  **Selenium WebDriver with Java** ☕    
-
 * 📙 [Tutorial](https://github.com/denhoefel/TestAutomation/wiki/Tutorial)
 * 🛠️ [Setup and structure](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Setup)
 * 🧩 [Dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
