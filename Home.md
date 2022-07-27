@@ -2,7 +2,7 @@ Welcome to my wiki page!
 
 ### Learning 📚 
 
-🙌 **[Setting a Foundation for Successful Test Automation](https://github.com/denhoefel/TestAutomation/wiki/Setting-a-Foundation-For-Test-Automation-Success/_edit)**
+🙌 **[Setting a Foundation for Successful Test Automation](https://github.com/denhoefel/TestAutomation/wiki/%F0%9F%99%8C-Setting-a-Foundation-For-Test-Automation-Success)**
 
 🤖  **[Selenium WebDriver with Java](https://github.com/denhoefel/TestAutomation/wiki/%F0%9F%A4%96--Selenium-WebDriver-with-Java-%E2%98%95)** ☕    
 
