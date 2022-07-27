@@ -1,10 +1,7 @@
 ## [🏠 Home](https://github.com/denhoefel/TestAutomation/wiki)
 
+### Learning 📚 
 
-### Selenium Web Java
+* 🙌 **[Setting a Foundation for Successful Test Automation](https://github.com/denhoefel/TestAutomation/wiki/Setting-a-Foundation-For-Test-Automation-Success/_edit)**
 
-* [🛠️ Setup and structure](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Setup)
-* [🧩 Dependencies](https://github.com/denhoefel/TestAutomation/wiki/Dependencies)
-* [☕ Classes](https://github.com/denhoefel/TestAutomation/wiki/Classes)
-* [💡 Methods](https://github.com/denhoefel/TestAutomation/wiki/Methods#setup)
-* [🕮 Selenium Documentation](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Documentation)
+* 🤖  **[Selenium WebDriver with Java](https://github.com/denhoefel/TestAutomation/wiki/%F0%9F%A4%96--Selenium-WebDriver-with-Java-%E2%98%95)** ☕   
