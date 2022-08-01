@@ -1,7 +1,7 @@
 Welcome to the Learning page 📚 ! 
 
 ### Scrum 🧑‍🤝‍🧑 
-
+**[Scrum Training](https://github.com/denhoefel/Learning/wiki/Scrum-training)**
  
 
 ### Test Automation 🤖  
