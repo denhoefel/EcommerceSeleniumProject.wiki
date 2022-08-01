@@ -1,3 +1,4 @@
+# Agile
 ## Agile Manifesto
 
 * Individuals and interactions over processes and tools
@@ -5,7 +6,7 @@
 * Customer collaboration over contract negotiation
 * Responding to change over following a plan
 
-## PDCA
+## PDCA - The Plan-do-check-act Procedure
 * Plan: Recognize an opportunity and plan a change.
 * Do: Test the change. Carry out a small-scale study.
 * Check: Review the test, analyze the results, and identify what you’ve learned.
