@@ -1,10 +1,14 @@
-Welcome to my wiki page!
+Welcome to the Learning page 📚 ! 
 
-### Learning 📚 
+### Scrum 🧑‍🤝‍🧑 
+
+ 
+
+### Test Automation 🤖  
 
 🙌 **[Setting a Foundation for Successful Test Automation](https://github.com/denhoefel/TestAutomation/wiki/%F0%9F%99%8C-Setting-a-Foundation-For-Test-Automation-Success)**
 
-🤖  **[Selenium WebDriver with Java](https://github.com/denhoefel/TestAutomation/wiki/%F0%9F%A4%96--Selenium-WebDriver-with-Java-%E2%98%95)** ☕    
+☕ **[Selenium WebDriver with Java](https://github.com/denhoefel/TestAutomation/wiki/%F0%9F%A4%96--Selenium-WebDriver-with-Java-%E2%98%95)**    
 
 ### Fake data
 * 🤓 [4 Devs](https://www.4devs.com.br/)
