@@ -1,5 +1,7 @@
 _On this tutorial, you will learn how to automate tests via Selenium Webdriver with Java and TestNG. The page being automated is http://the-internet.herokuapp.com/, which contains many examples of different pages. The tutorial will explain how to test the "Login page" area._
 
+The whole content is provided by the Test Automation University available [here](https://testautomationu.applitools.com/selenium-webdriver-tutorial-java/)
+
 # Setup
 ![Setup](https://cdn-icons-png.flaticon.com/128/826/826073.png)
 ## 1 - Download and installation
