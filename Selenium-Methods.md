@@ -13,6 +13,17 @@ _Simple find element in the screen_
 
 _Check the number of elements in a list_
 
+### 🆗🆗 Assertions
+
+import static org.testng.Assert.*;
+
+````
+assertEquals("received text", "expected"); //compare with the exact same text
+````
+````
+assertTrue("received text".contains("expected"); //compare with the exact same text
+
+````
 ## Advanced Elements
 Use the **Actions** class from Selenium
 
