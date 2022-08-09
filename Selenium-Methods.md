@@ -15,7 +15,9 @@ _Check the number of elements in a list_
 
 ### 🆗🆗 Assertions
 
+````
 import static org.testng.Assert.*;
+````
 
 ````
 assertEquals("received text", "expected"); //compare with the exact same text
