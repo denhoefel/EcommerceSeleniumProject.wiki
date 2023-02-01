@@ -4,6 +4,6 @@
 * ☕ [Classes](https://github.com/denhoefel/TestAutomation/wiki/Classes)
 * 💝 [Selenium Methods](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Methods)
 * 🕖 [Wait Strategies](https://github.com/denhoefel/Learning/wiki/Wait-Strategies)
-* :mag_right: [Locators](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Locators)
+* :mag_right: [Find Elements](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Locators)
 * 🎁 [Element Interactions examples](https://github.com/denhoefel/TestAutomation/wiki/Element-Interactions-examples)
 * 💥 [Errors](https://github.com/denhoefel/TestAutomation/wiki/Errors)
