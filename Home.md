@@ -14,9 +14,9 @@ Welcome to the Learning page 📚 !
 * 🤓 [4 Devs](https://www.4devs.com.br/)
 * 🤓 [theonegenerator](https://theonegenerator.com/)
 
-### Websites to automate🏰
+### Websites to automate
 
 * http://the-internet.herokuapp.com/
 * http://www.automationpractice.pl/index.php
 
-### Selenium + Java Project   
+### Selenium + Java Project  🏰 
