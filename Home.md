@@ -15,5 +15,6 @@ Welcome to the Learning page 📚 !
 * 🤓 [theonegenerator](https://theonegenerator.com/)
 
 ### Websites to automate
-http://automationpractice.com/index.php
+
 http://the-internet.herokuapp.com/
+http://www.automationpractice.pl/index.php
