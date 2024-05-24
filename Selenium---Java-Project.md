@@ -1,5 +1,5 @@
 # links
-* Test Cases
+* [Test Cases](#test-cases)
 ----------------------
 
 ## Test Cases
