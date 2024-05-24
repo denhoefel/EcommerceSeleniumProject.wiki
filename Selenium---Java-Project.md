@@ -1,11 +1,13 @@
-# links
+## Topics
 * [Test Cases](#test-cases)
 ----------------------
 
 ## Test Cases
 
 #### Login e Logout
-#### Cadastro de Usuário
-#### Pesquisa e Filtro de Produtos
-#### Adição e Remoção de Produtos no Carrinho
-#### Finalização de Compra
+
+#### Search and Filter products
+
+#### Add and remove product from cart
+
+#### Buy Items
