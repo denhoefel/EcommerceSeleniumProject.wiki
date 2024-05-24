@@ -2,7 +2,7 @@
 
 ### Learning 📚 
 * 🧑‍🤝‍🧑 **[Scrum](https://github.com/denhoefel/Learning/wiki#scrum-)**
-* 🤖 **[Test Automation](https://github.com/denhoefel/Learning/wiki#test-automation-)**
+* 🤖 [**[Test Automation](https://github.com/denhoefel/Learning/wiki#test-automation-)**](https://github.com/denhoefel/Learning/wiki/%F0%9F%A4%96--Selenium-WebDriver-with-Java-%E2%98%95)
 
 ### Resources ⚙️
 #### Fake data
