@@ -16,5 +16,5 @@ Welcome to the Learning page 📚 !
 
 ### Websites to automate
 
-http://the-internet.herokuapp.com/
-http://www.automationpractice.pl/index.php
+* http://the-internet.herokuapp.com/
+* http://www.automationpractice.pl/index.php
