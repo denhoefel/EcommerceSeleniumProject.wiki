@@ -18,4 +18,4 @@ And the user clicks the Sign in button<br>
 And the user should see a welcome message "**Welcome to your account. Here you can manage all of your personal information and orders**."
 
 
-[Return to the List of Test Cases Page](https://github.com/denhoefel/Learning/wiki/Selenium---Java-Project#test-cases)
+ 🔙 [Return to the List of Test Cases Page](https://github.com/denhoefel/Learning/wiki/Selenium---Java-Project#test-cases)
