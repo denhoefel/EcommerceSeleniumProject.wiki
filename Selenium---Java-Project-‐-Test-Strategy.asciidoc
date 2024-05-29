@@ -1,0 +1,18 @@
+## Test Strategy
+
+### Manual Test Case Syntax
+* Cucumber (Gherkin Syntax)
+
+**Example** - Feature: Login Functionality
+
+  Scenario: Successful login with valid credentials
+    Given the user "test_user" is registered
+    And the user is on the login page
+    When the user enters the username "test_user"
+    And the user enters the password "password123"
+    And the user clicks the login button
+    Then the user should be redirected to the homepage
+    And the user should see a welcome message "Welcome, test_user"
+
+
+
