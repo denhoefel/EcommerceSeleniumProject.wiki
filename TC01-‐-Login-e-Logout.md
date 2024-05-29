@@ -1,16 +1,20 @@
 TC01 - Login e Logout
 
-Description
+### Description
 
 
-Environment
+### Environment
 http://www.automationpractice.pl/index.php
 
-Test Data
+### Test Data
+User: curso_teste_3@gmail.com
 
+### Test Script
 
-Test Steps
-1. 
-
-Expected Results
-1. 
+**Given** the user "test_user" is registered<br>
+And the user is on the login page<br>
+**When** the user enters the username "test_user"<br>
+And the user enters the password "password123"<br>
+And the user clicks the login button<br>
+**Then** the user should be redirected to the homepage<br>
+And the user should see a welcome message "Welcome, test_user"
