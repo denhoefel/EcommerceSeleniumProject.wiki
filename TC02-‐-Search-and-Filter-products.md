@@ -18,8 +18,5 @@ And the user clicks the Search button<br>
 **Then** the user should be redirected to the search results page<br>
 And the user should see products related to the keyword "Dress"<br>
 
-When the user applies the filter for category "Women"<br>
-And the user applies the filter for size "M"<br>
-And the user applies the filter for color "Black"<br>
+When the user applies the sort filter by "Price"<br>
 Then the user should see filtered results<br>
-And all displayed products should match the filters applied (category: "Women", size: "M", color: "Black")<br>
