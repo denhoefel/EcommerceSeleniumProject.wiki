@@ -15,4 +15,19 @@
     And the user should see a welcome message "Welcome, test_user"
 
 
+### Test Automation Tool Definition
+* Selenium Webdriver
+* Java
+* TestNG
+* Maven
+
+### Supported Browsers
+* Chrome
+
+### Other Tools
+* Git
+* Jenkins (For CI/CD)
+* IDE - InteliJ
+* Manual Test Management at Github page.
+
 
