@@ -22,6 +22,11 @@ Open the pom.xml file and add the [properties](https://github.com/denhoefel/Test
 
 Add ChromeDriver in the resources folder. Details [here](https://github.com/denhoefel/TestAutomation/wiki/Selenium-Project-Structure#-resources)
 
+**Big Picture of the Project Folder Structure**
+
+![image](https://github.com/denhoefel/EcommerceSeleniumProject/assets/54753478/37b32b7b-5889-4b5b-9339-4953923321ce)
+
+
 # Framework 
 ![1958764](https://user-images.githubusercontent.com/54753478/158678850-a1a94117-236f-4b13-ba04-4927850fd38c.png)
 
