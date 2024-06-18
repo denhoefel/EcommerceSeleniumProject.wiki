@@ -15,7 +15,7 @@ And the user is on the Sign in page<br>
 And the user enters the password "abc.123"<br>
 And the user clicks the Sign in button<br>
 **Then** the user should be redirected to the homepage<br>
-And the user should see a welcome message "**Welcome to your account. Here you can manage all of your personal information and orders**."
+And the user should see a welcome message "**My account**."
 
 
  🔙 [Return to the List of Test Cases Page](https://github.com/denhoefel/Learning/wiki/Selenium---Java-Project#test-cases)
