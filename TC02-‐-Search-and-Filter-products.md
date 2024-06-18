@@ -18,5 +18,5 @@ And the user clicks the Search button<br>
 **Then** the user should be redirected to the search results page<br>
 And the user should see products related to the keyword "Dress"<br>
 
-When the user applies the sort filter by "Price"<br>
-Then the user should see filtered results<br>
+**When** the user applies the sort filter by "Highest Price"<br>
+**Then** the user should see filtered results by Highest Price in Top and Lower Price in the bottom of the page<br>
