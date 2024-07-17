@@ -5,7 +5,7 @@ The Wait Strategies are added inside the BaseTests class.
 ![image](https://user-images.githubusercontent.com/54753478/168053213-3985b64a-095b-4e9c-9621-52e5ca8c3517.png)
 
 ```
-driver.manage().timeouts().implicitlywait(25 timeunit.seconds)
+ driver.manage().timeouts().implicitlyWait(25, TimeUnit.SECONDS);
 
 ``` 
 
